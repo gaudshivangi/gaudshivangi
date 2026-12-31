@@ -1,6 +1,5 @@
 <h1>
-  Hi there!
-  <img src="Kawaii Chick Waving Animation Frames (0.5x).gif" width="55" align="center" alt="Waving kitty">
+  Hi there! <img src="Kawaii Chick Waving Animation Frames (0.5x).gif" width="55" align="center" alt="Waving kitty">
 </h1>
 
  I'm Shivangi, a final-year **BSc IT student** interested in **Cloud Engineering and IT Infrastructure**.
