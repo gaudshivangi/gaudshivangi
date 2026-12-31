@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there! <div align="right">
+  <img src=""C:\Users\gaudr\Downloads\Kawaii Chick Waving Animation Frames (0.5x).gif"" width="120" alt="Waving yellow duck">
+</div>
 
-<!--
-**gaudshivangi/gaudshivangi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ I'm Shivangi, a final-year **BSc IT student** interested in **Cloud Engineering and IT Infrastructure**.
 
-Here are some ideas to get you started:
+Currently learning and exploring Linux, Networking, and Cloud Technologies while building my technical foundation step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Linux 
+- Computer Networking
+- AWS & Cloud Computing
+- Windows Server & Virtualization
+- Git and GitHub
+
+## Fun Facts
+- Linux commands are slowly becoming part of my daily routine.
+- I enjoy understanding how things work rather than just memorising them.
+- I like taking notes while learning new technical concepts.
+- Cloud technology is where I hope to build my career.
+- Still learning, experimenting, and figuring things out one step at a time.
