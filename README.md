@@ -1,6 +1,7 @@
-# Hi there! <div align="right">
-  <img src="Kawaii Chick Waving Animation Frames (0.5x).gif" width="120" alt="Waving yellow duck">
-</div>
+<h1>
+  Hi there!
+  <img src="assets/kitty-wave.gif" width="55" align="center" alt="Waving kitty">
+</h1>
 
  I'm Shivangi, a final-year **BSc IT student** interested in **Cloud Engineering and IT Infrastructure**.
 
