@@ -1,5 +1,5 @@
 # Hi there! <div align="right">
-  <img src=""C:\Users\gaudr\Downloads\Kawaii Chick Waving Animation Frames (0.5x).gif"" width="120" alt="Waving yellow duck">
+  <img src="Kawaii Chick Waving Animation Frames (0.5x).gif" width="120" alt="Waving yellow duck">
 </div>
 
  I'm Shivangi, a final-year **BSc IT student** interested in **Cloud Engineering and IT Infrastructure**.
